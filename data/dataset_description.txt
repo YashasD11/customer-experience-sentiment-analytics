@@ -1,0 +1,83 @@
+📊 Dataset Description
+
+The dataset used in this project contains customer feedback records
+collected to analyze customer experience and satisfaction levels. Each
+record represents a customer’s review or comment about the services
+provided by the company, along with some demographic and service-related
+attributes.
+
+The dataset is used to perform sentiment analysis using Natural Language
+Processing (NLP) and generate insights about customer satisfaction,
+service quality, and common complaints.
+
+Dataset Structure
+
+  -----------------------------------------------------------------------
+  Column Name                         Description
+  ----------------------------------- -----------------------------------
+  CustomerFeedback                    Textual feedback provided by the
+                                      customer describing their
+                                      experience with the service. This
+                                      column is used as the primary input
+                                      for sentiment analysis.
+
+  gender                              Gender of the customer providing
+                                      the feedback (e.g., Male, Female).
+                                      Used for demographic analysis of
+                                      sentiment patterns.
+
+  SeniorCitizen                       Indicates whether the customer is a
+                                      senior citizen (1 = Yes, 0 = No).
+                                      Helps analyze satisfaction levels
+                                      across age groups.
+
+  InternetService                     Type of internet service subscribed
+                                      by the customer (e.g., DSL, Fiber
+                                      optic, No service). Used to study
+                                      sentiment trends across service
+                                      types.
+
+  Location                            Geographic location or region of
+                                      the customer. Used to identify
+                                      areas with higher levels of
+                                      dissatisfaction.
+  -----------------------------------------------------------------------
+
+Target Variable
+
+The project generates a Sentiment label based on the feedback text using
+NLP techniques.
+
+  -----------------------------------------------------------------------
+  Sentiment Label                                Meaning
+  ---------------------------------------------- ------------------------
+  Positive                                       Customer feedback
+                                                 indicates satisfaction
+                                                 with the service.
+
+  Negative                                       Customer feedback
+                                                 expresses
+                                                 dissatisfaction,
+                                                 complaints, or service
+                                                 issues.
+  -----------------------------------------------------------------------
+
+Dataset Usage in the Project
+
+The dataset is used for the following tasks:
+
+-   Training a machine learning model to classify feedback sentiment.
+-   Extracting insights about customer satisfaction trends.
+-   Identifying frequent complaint keywords.
+-   Visualizing customer experience patterns through an interactive
+    dashboard.
+
+Data Characteristics
+
+-   Contains textual feedback data for sentiment analysis.
+-   Includes demographic and service attributes for deeper insights.
+-   Supports both machine learning modeling and business analytics.
+
+This dataset enables businesses to monitor customer experience, detect
+service issues, and make data-driven improvements to enhance customer
+satisfaction.
